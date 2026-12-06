@@ -1,0 +1,410 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef2f9;
+    color: #1e293b;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 15px 60px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.petit-logo {
+    width: 36px;
+    height: 36px;
+    margin-right: 10px;
+}
+
+.logo span {
+    font-size: 20px;
+    font-weight: bold;
+    color: #252b61;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+}
+
+nav li {
+    margin-left: 25px;
+}
+
+nav a:link,
+nav a:visited {
+    text-decoration: none;
+    color: #475569;
+    font-weight: bold;
+    font-size: 15px;
+    padding-bottom: 5px;
+}
+
+nav a:hover,
+nav a:active {
+    color: #3b429f;
+    border-bottom: 2px solid #3b429f;
+}
+.banniere {
+    text-align: center;
+    padding: 30px 40px 20px 40px;
+}
+
+.badge-categorie {
+    display: inline-block;
+    padding: 5px 16px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #2b2d6e;
+    border: 1px solid #94a3b8;
+    border-radius: 20px;
+    background-color: #ffffff;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 34px;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.sous-titre {
+    color: #475569;
+    font-size: 15px;
+}
+.conteneur-deux-colonnes {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px 35px 40px;
+}
+
+.colonne-principale {
+    width: 70%;
+}
+
+.colonne-laterale {
+    width: 27%;
+}
+
+/* Style des cartes blanches */
+.bloc-carte {
+    background-color: #ffffff;
+    border: 1px solid #dce4f0;
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+section:target {
+    border: 2px solid #2b2d6e;
+}
+
+h2 {
+    font-size: 18px;
+    color: #0f172a;
+    margin-bottom: 16px;
+}
+.grille-technologies {
+    display: flex;
+    justify-content: space-between;
+}
+
+.carte-tech {
+    width: 45%;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.titre-avec-image {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.icone-tech {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+}
+
+.carte-tech h3 {
+    color: #0f172a;
+    font-size: 15px;
+}
+
+.carte-tech p {
+    font-size: 13px;
+    color: #475569;
+}
+
+/* 5. SECTION 2 : LISTE DES 5 MÉTIERS IMPACTÉS */
+.liste-metiers {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.liste-metiers li {
+    width: 16%;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.liste-metiers strong {
+    font-size: 13px;
+    color: #0f172a;
+    margin-bottom: 16px;
+}
+
+.badge-risque {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+    border-radius: 12px;
+    font-size: 9px;
+    font-weight: bold;
+    padding: 4px 6px;
+}
+
+#details-metiers {
+    border: 2px solid #d8d9f4;
+}
+
+.liste-explications {
+    display: flex;
+    flex-direction: column;
+}
+
+.carte-explication {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+}
+
+.carte-explication h3 {
+    font-size: 15px;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.carte-explication p {
+    font-size: 13px;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.source-texte {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: bold;
+}
+
+.source-texte a:link, .source-texte a:visited {
+    color: #2b2d6e;
+    text-decoration: none;
+}
+
+.source-texte a:hover {
+    text-decoration: underline;
+}
+
+.liste-competences {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.liste-competences li {
+    background-color: #2b2d6e;
+    color: #ffffff;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 8px 16px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+/* 7. COLONNE LATÉRALE ASIDE */
+video {
+    border-radius: 10px;
+    background-color: #1e293b;
+}
+
+figcaption {
+    font-size: 12px;
+    color: #475569;
+    margin-top: 8px;
+}
+
+.bloc-stat {
+    margin-bottom: 14px;
+}
+
+.grand-chiffre {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2b2d6e;
+}
+
+.bloc-stat strong {
+    font-size: 14px;
+    color: #0f172a;
+}
+
+.desc-stat {
+    font-size: 12px;
+    color: #475569;
+    margin-top: 2px;
+}
+
+.liste-ressources {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.liste-ressources li {
+    width: 48%;
+    margin-bottom: 8px;
+}
+
+.liste-ressources li.lien-large {
+    width: 100%;
+}
+
+.liste-ressources a:link, .liste-ressources a:visited {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #f8fafc;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+    border-radius: 20px;
+    padding: 8px 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.liste-ressources a:hover {
+    background-color: #2b2d6e;
+    color: #ffffff;
+    border-color: #2b2d6e;
+}
+footer {
+    background-color: #070d19;
+    text-align: center;
+    padding: 16px;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+footer a:link, footer a:visited {
+    color: #93c5fd;
+    text-decoration: none;
+    margin-left: 6px;
+    margin-right: 6px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+/* Badges spécifiques pour transformation.html */
+.badge-evolution {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    border: 1px solid #93c5fd;
+    border-radius: 12px;
+    font-size: 9px;
+    font-weight: bold;
+    padding: 4px 6px;
+}
+.badge-nouveau {
+    background-color: #dcfce7;
+    color: #15803d;
+    border: 1px solid #86efac;
+    border-radius: 12px;
+    font-size: 9px;
+    font-weight: bold;
+    padding: 4px 6px;
+}
+@media screen and (max-width: 900px) {
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav li {
+        margin-left: 10px;
+        margin-right: 10px;
+        margin-bottom: 8px;
+    }
+
+    .conteneur-deux-colonnes {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .colonne-principale,
+    .colonne-laterale {
+        width: 100%;
+    }
+
+    .grille-technologies {
+        flex-direction: column;
+    }
+
+    .carte-tech {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .liste-metiers {
+        flex-wrap: wrap;
+    }
+
+    .liste-metiers li {
+        width: 45%;
+        margin-bottom: 12px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .liste-metiers li {
+        width: 100%;
+    }
+}
+
